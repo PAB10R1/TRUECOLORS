@@ -1,16 +1,12 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
 
 package com.mycompany.truecolorsscores;
+import View.Principal;
 
-/**
- *
- * @author pablo
- */
+
 public class TRUECOLORSSCORES {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Principal jframe = new Principal();
+        jframe.setVisible(true);     
     }
 }

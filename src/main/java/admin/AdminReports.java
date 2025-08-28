@@ -5,6 +5,7 @@ import java.awt.Image;
 import javax.swing.Icon;
 import javax.swing.ImageIcon;
 import javax.swing.JLabel;
+import javax.swing.JOptionPane;
 
 
 public class AdminReports extends javax.swing.JPanel {
@@ -41,7 +42,7 @@ public class AdminReports extends javax.swing.JPanel {
 
         jLabel6.setFont(new java.awt.Font("Roboto", 1, 48)); // NOI18N
         jLabel6.setText("Reportes de notas");
-        txtName.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(197, 30, -1, -1));
+        txtName.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(350, 40, -1, -1));
 
         btnBuscar.setBackground(new java.awt.Color(2, 128, 44));
         btnBuscar.setFont(new java.awt.Font("Roboto", 1, 18)); // NOI18N
@@ -52,9 +53,9 @@ public class AdminReports extends javax.swing.JPanel {
                 btnBuscarActionPerformed(evt);
             }
         });
-        txtName.add(btnBuscar, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 110, 101, 41));
+        txtName.add(btnBuscar, new org.netbeans.lib.awtextra.AbsoluteConstraints(460, 130, 101, 41));
 
-        jTable2.setBackground(new java.awt.Color(254, 229, 229));
+        jTable2.setBackground(new java.awt.Color(218, 249, 249));
         jTable2.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null},
@@ -165,19 +166,17 @@ public class AdminReports extends javax.swing.JPanel {
         jTable2.setRowHeight(30);
         jScrollPane3.setViewportView(jTable2);
 
-        txtName.add(jScrollPane3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 215, 1060, 535));
+        txtName.add(jScrollPane3, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 190, 1060, 560));
 
-        jLabel5.setFont(new java.awt.Font("Roboto", 0, 18)); // NOI18N
+        jLabel5.setFont(new java.awt.Font("Roboto", 0, 36)); // NOI18N
         jLabel5.setText("Grado: ");
-        txtName.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(51, 120, -1, -1));
+        txtName.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 130, -1, -1));
 
-        comboBoxGrado.setBackground(new java.awt.Color(21, 5, 129));
         comboBoxGrado.setFont(new java.awt.Font("Roboto", 1, 12)); // NOI18N
-        comboBoxGrado.setForeground(new java.awt.Color(255, 255, 255));
         comboBoxGrado.setMaximumRowCount(20);
         comboBoxGrado.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
         comboBoxGrado.setToolTipText("");
-        txtName.add(comboBoxGrado, new org.netbeans.lib.awtextra.AbsoluteConstraints(133, 122, 124, -1));
+        txtName.add(comboBoxGrado, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 130, 124, 40));
 
         btnBuscar1.setBackground(new java.awt.Color(2, 128, 44));
         btnBuscar1.setFont(new java.awt.Font("Roboto", 1, 18)); // NOI18N
@@ -188,10 +187,10 @@ public class AdminReports extends javax.swing.JPanel {
                 btnBuscar1ActionPerformed(evt);
             }
         });
-        txtName.add(btnBuscar1, new org.netbeans.lib.awtextra.AbsoluteConstraints(628, 105, 250, 41));
+        txtName.add(btnBuscar1, new org.netbeans.lib.awtextra.AbsoluteConstraints(630, 130, 250, 41));
 
         lblReports.setFont(new java.awt.Font("Roboto", 1, 48)); // NOI18N
-        txtName.add(lblReports, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 13, 88, 80));
+        txtName.add(lblReports, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 30, 88, 80));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
@@ -210,6 +209,8 @@ public class AdminReports extends javax.swing.JPanel {
     }//GEN-LAST:event_btnBuscarActionPerformed
 
     private void btnBuscar1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBuscar1ActionPerformed
+ //acá hay que agregar si no selecciona el estudiante
+            JOptionPane.showMessageDialog(this, "Tarjeta de notas generada exitosamente");
 
     }//GEN-LAST:event_btnBuscar1ActionPerformed
 

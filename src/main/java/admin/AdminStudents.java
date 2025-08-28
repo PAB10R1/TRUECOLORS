@@ -936,11 +936,11 @@ public class AdminStudents extends javax.swing.JPanel {
     }//GEN-LAST:event_txtCorreo1ActionPerformed
 
     private void btnActualizarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnActualizarActionPerformed
-        if(txtDireccion.getText().isEmpty()||txtEncargado.getText().isEmpty() ||txtNumero.getText().isEmpty() ||txtCorreo.getText().isEmpty()){
+        if(txtDireccion1.getText().isEmpty()||txtEncargado1.getText().isEmpty() ||txtNumero1.getText().isEmpty() ||txtCorreo1.getText().isEmpty()){
             JOptionPane.showMessageDialog(this, "Todos los campos deben ser rellenados");
         } else if (!txtNumero1.getText().matches("\\d+")||!txtId.getText().matches("\\d+")){
             JOptionPane.showMessageDialog(this, "El campo Número e Id no puede tener letras");
-        } else if (txtEncargado.getText().matches("\\d+")){
+        } else if (txtEncargado1.getText().matches("[a-zA-Z]+")){
             JOptionPane.showMessageDialog(this, "El campo Encargado no puede contener dígitos");
         }else {
             JOptionPane.showMessageDialog(this, "Registro creado exitosamente");
@@ -971,7 +971,7 @@ public class AdminStudents extends javax.swing.JPanel {
             JOptionPane.showMessageDialog(this, "Todos los campos deben ser rellenados");
         } else if (!txtNumero.getText().matches("\\d+")||!txtDpi.getText().matches("\\d+")){
             JOptionPane.showMessageDialog(this, "El campo Número y Dpi no pueden tener letras");
-        } else if (txtNombre.getText().matches("\\d+")||txtEncargado.getText().matches("\\d+")){
+        } else if (txtNombre.getText().matches("[a-zA-Z]+")||txtEncargado.getText().matches("[a-zA-Z]+")){
             JOptionPane.showMessageDialog(this, "El campo Nombre y Encargado no pueden contener dígitos");
         }else {
             JOptionPane.showMessageDialog(this, "Registro creado exitosamente");

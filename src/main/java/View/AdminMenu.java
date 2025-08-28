@@ -31,6 +31,7 @@ public class AdminMenu extends javax.swing.JFrame {
     private void initComponents() {
 
         pnlFondo = new javax.swing.JPanel();
+        panelBase = new FondoLogin();
         jPanel1 = new javax.swing.JPanel();
         lblLogo = new javax.swing.JLabel();
         lblGrade = new javax.swing.JLabel();
@@ -46,12 +47,14 @@ public class AdminMenu extends javax.swing.JFrame {
         reportsicon = new javax.swing.JLabel();
         scoresicon = new javax.swing.JLabel();
         lblBack = new javax.swing.JLabel();
-        panelBase = new FondoLogin();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
         pnlFondo.setBackground(new java.awt.Color(230, 243, 249));
         pnlFondo.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
+
+        panelBase.setLayout(new java.awt.BorderLayout());
+        pnlFondo.add(panelBase, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 0, 1060, 750));
 
         jPanel1.setBackground(new java.awt.Color(0, 0, 51));
         jPanel1.setForeground(new java.awt.Color(51, 0, 153));
@@ -177,10 +180,7 @@ public class AdminMenu extends javax.swing.JFrame {
         });
         jPanel1.add(lblBack, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 650, 40, 40));
 
-        pnlFondo.add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(-7, 0, 240, 750));
-
-        panelBase.setLayout(new java.awt.BorderLayout());
-        pnlFondo.add(panelBase, new org.netbeans.lib.awtextra.AbsoluteConstraints(230, 0, 1060, 750));
+        pnlFondo.add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, -1, 750));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);

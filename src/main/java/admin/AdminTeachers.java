@@ -49,7 +49,6 @@ public class AdminTeachers extends javax.swing.JPanel {
         panelActualizar = new javax.swing.JPanel();
         lblDelete = new javax.swing.JLabel();
         jLabel14 = new javax.swing.JLabel();
-        txtId = new javax.swing.JTextField();
         jLabel15 = new javax.swing.JLabel();
         jSeparator7 = new javax.swing.JSeparator();
         btnActualizar = new javax.swing.JButton();
@@ -65,6 +64,7 @@ public class AdminTeachers extends javax.swing.JPanel {
         jSeparator12 = new javax.swing.JSeparator();
         txtCorreo2 = new javax.swing.JTextField();
         jLabel13 = new javax.swing.JLabel();
+        txtId = new javax.swing.JTextField();
         txtNumero2 = new javax.swing.JTextField();
         jPanel2 = new javax.swing.JPanel();
         jScrollPane2 = new javax.swing.JScrollPane();
@@ -307,23 +307,6 @@ public class AdminTeachers extends javax.swing.JPanel {
         jLabel14.setFont(new java.awt.Font("Roboto", 1, 48)); // NOI18N
         jLabel14.setText("Actualizar");
 
-        txtId.setEditable(false);
-        txtId.setBackground(new java.awt.Color(251, 253, 225));
-        txtId.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
-        txtId.setForeground(new java.awt.Color(204, 204, 204));
-        txtId.setText("Id del usuario");
-        txtId.setBorder(javax.swing.BorderFactory.createEmptyBorder(1, 1, 1, 1));
-        txtId.addMouseListener(new java.awt.event.MouseAdapter() {
-            public void mousePressed(java.awt.event.MouseEvent evt) {
-                txtIdMousePressed(evt);
-            }
-        });
-        txtId.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                txtIdActionPerformed(evt);
-            }
-        });
-
         jLabel15.setFont(new java.awt.Font("Roboto", 1, 24)); // NOI18N
         jLabel15.setText("Id:");
 
@@ -410,6 +393,25 @@ public class AdminTeachers extends javax.swing.JPanel {
         jLabel13.setFont(new java.awt.Font("Roboto", 1, 24)); // NOI18N
         jLabel13.setText("Número:");
 
+        txtId.setBackground(new java.awt.Color(251, 253, 225));
+        txtId.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        txtId.setForeground(new java.awt.Color(204, 204, 204));
+        txtId.setText("Escribe el Id");
+        txtId.setBorder(javax.swing.BorderFactory.createEmptyBorder(1, 1, 1, 1));
+        txtId.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                txtIdMouseClicked(evt);
+            }
+            public void mousePressed(java.awt.event.MouseEvent evt) {
+                txtIdMousePressed(evt);
+            }
+        });
+        txtId.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtIdActionPerformed(evt);
+            }
+        });
+
         txtNumero2.setBackground(new java.awt.Color(251, 253, 225));
         txtNumero2.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         txtNumero2.setForeground(new java.awt.Color(204, 204, 204));
@@ -435,10 +437,9 @@ public class AdminTeachers extends javax.swing.JPanel {
             .addGroup(panelActualizarLayout.createSequentialGroup()
                 .addGap(46, 46, 46)
                 .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(txtNumero2, javax.swing.GroupLayout.PREFERRED_SIZE, 259, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel13, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                        .addComponent(txtNumero2, javax.swing.GroupLayout.Alignment.LEADING)
-                        .addComponent(jSeparator12, javax.swing.GroupLayout.Alignment.LEADING, javax.swing.GroupLayout.PREFERRED_SIZE, 259, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(jSeparator12, javax.swing.GroupLayout.PREFERRED_SIZE, 259, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jLabel17, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
                         .addComponent(jSeparator13, javax.swing.GroupLayout.Alignment.LEADING)
@@ -448,27 +449,27 @@ public class AdminTeachers extends javax.swing.JPanel {
                         .addComponent(jLabel16, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(lblNombre, javax.swing.GroupLayout.PREFERRED_SIZE, 297, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(panelActualizarLayout.createSequentialGroup()
-                        .addComponent(lblUpdate, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(42, 42, 42)
-                        .addComponent(jLabel14))
                     .addComponent(txtDireccion2, javax.swing.GroupLayout.PREFERRED_SIZE, 436, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(jSeparator10, javax.swing.GroupLayout.PREFERRED_SIZE, 416, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addGroup(panelActualizarLayout.createSequentialGroup()
-                        .addGap(33, 33, 33)
-                        .addComponent(jLabel15, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(panelActualizarLayout.createSequentialGroup()
-                                .addComponent(txtId, javax.swing.GroupLayout.PREFERRED_SIZE, 97, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(50, 50, 50)
-                                .addComponent(btnActualizar, javax.swing.GroupLayout.PREFERRED_SIZE, 133, javax.swing.GroupLayout.PREFERRED_SIZE))
-                            .addComponent(jSeparator7, javax.swing.GroupLayout.PREFERRED_SIZE, 97, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addGroup(panelActualizarLayout.createSequentialGroup()
                         .addGap(49, 49, 49)
                         .addComponent(lblDelete, javax.swing.GroupLayout.PREFERRED_SIZE, 109, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(30, 30, 30)
-                        .addComponent(btnBorrar)))
+                        .addComponent(btnBorrar))
+                    .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
+                        .addGroup(panelActualizarLayout.createSequentialGroup()
+                            .addGap(33, 33, 33)
+                            .addComponent(jLabel15, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                            .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                .addComponent(jSeparator7, javax.swing.GroupLayout.PREFERRED_SIZE, 97, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(txtId, javax.swing.GroupLayout.PREFERRED_SIZE, 80, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                            .addComponent(btnActualizar, javax.swing.GroupLayout.PREFERRED_SIZE, 133, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGroup(panelActualizarLayout.createSequentialGroup()
+                            .addComponent(lblUpdate, javax.swing.GroupLayout.PREFERRED_SIZE, 100, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addGap(42, 42, 42)
+                            .addComponent(jLabel14))))
                 .addContainerGap(18, Short.MAX_VALUE))
         );
         panelActualizarLayout.setVerticalGroup(
@@ -486,8 +487,8 @@ public class AdminTeachers extends javax.swing.JPanel {
                 .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                     .addComponent(jLabel15)
                     .addGroup(panelActualizarLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                        .addComponent(txtId, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addComponent(btnActualizar, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addComponent(btnActualizar, javax.swing.GroupLayout.PREFERRED_SIZE, 33, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addComponent(txtId, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jSeparator7, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(33, 33, 33)
@@ -516,7 +517,7 @@ public class AdminTeachers extends javax.swing.JPanel {
                         .addComponent(jSeparator10, javax.swing.GroupLayout.PREFERRED_SIZE, 10, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(36, 36, 36)
                         .addComponent(lblDelete, javax.swing.GroupLayout.PREFERRED_SIZE, 104, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                        .addContainerGap(56, Short.MAX_VALUE))
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, panelActualizarLayout.createSequentialGroup()
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addComponent(btnBorrar, javax.swing.GroupLayout.PREFERRED_SIZE, 38, javax.swing.GroupLayout.PREFERRED_SIZE)
@@ -668,14 +669,6 @@ public class AdminTeachers extends javax.swing.JPanel {
         // TODO add your handling code here:
     }//GEN-LAST:event_txtDireccionActionPerformed
 
-    private void txtIdMousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtIdMousePressed
-        reStart(txtId);
-    }//GEN-LAST:event_txtIdMousePressed
-
-    private void txtIdActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtIdActionPerformed
-        // TODO add your handling code here:
-    }//GEN-LAST:event_txtIdActionPerformed
-
     private void txtDireccion2MousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtDireccion2MousePressed
         reStart(txtDireccion2);
     }//GEN-LAST:event_txtDireccion2MousePressed
@@ -713,13 +706,13 @@ public class AdminTeachers extends javax.swing.JPanel {
         panel1.setBackground(new Color(232, 232, 232));
     }//GEN-LAST:event_panel1MouseClicked
 
-    private void txtNumero2MousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtNumero2MousePressed
-        reStart(txtNumero2);
-    }//GEN-LAST:event_txtNumero2MousePressed
+    private void txtIdMousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtIdMousePressed
+        reStart(txtId);
+    }//GEN-LAST:event_txtIdMousePressed
 
-    private void txtNumero2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNumero2ActionPerformed
+    private void txtIdActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtIdActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_txtNumero2ActionPerformed
+    }//GEN-LAST:event_txtIdActionPerformed
 
     private void txtCorreo2MousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtCorreo2MousePressed
         reStart(txtCorreo2);
@@ -729,9 +722,9 @@ public class AdminTeachers extends javax.swing.JPanel {
         // TODO add your handling code here:
     }//GEN-LAST:event_txtCorreo2ActionPerformed
 
-    private void txtNumero2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtNumero2MouseClicked
-        reStart(txtNumero2);
-    }//GEN-LAST:event_txtNumero2MouseClicked
+    private void txtIdMouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtIdMouseClicked
+        reStart(txtId);
+    }//GEN-LAST:event_txtIdMouseClicked
 
     private void txtCorreo2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtCorreo2MouseClicked
         reStart(txtCorreo2);
@@ -746,12 +739,24 @@ public class AdminTeachers extends javax.swing.JPanel {
             JOptionPane.showMessageDialog(this, "Todos los campos deben ser rellenados");
         } else if (!txtNumero.getText().matches("\\d+")||!txtDpi.getText().matches("\\d+")){
             JOptionPane.showMessageDialog(this, "El campo Número y Dpi no pueden tener letras");
-        } else if (txtNombre.getText().matches("\\d+")){
+        } else if (txtNombre.getText().matches("[a-zA-Z]+")){
             JOptionPane.showMessageDialog(this, "El campo Nombre no puede contener dígitos");
         }else {
             JOptionPane.showMessageDialog(this, "Registro creado exitosamente");
         }
     }//GEN-LAST:event_btnCrearActionPerformed
+
+    private void txtNumero2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtNumero2MouseClicked
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtNumero2MouseClicked
+
+    private void txtNumero2MousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtNumero2MousePressed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtNumero2MousePressed
+
+    private void txtNumero2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNumero2ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_txtNumero2ActionPerformed
 
         public void manyThingsJaja(){
         setImage(lblUser, "/images/user.png"); 

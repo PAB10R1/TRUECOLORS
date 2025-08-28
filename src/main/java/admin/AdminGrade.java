@@ -142,6 +142,9 @@ public class AdminGrade extends javax.swing.JPanel {
         txtNombre2.setText("Escribe el identificador del grado \"Intro\"");
         txtNombre2.setBorder(javax.swing.BorderFactory.createEmptyBorder(1, 1, 1, 1));
         txtNombre2.addMouseListener(new java.awt.event.MouseAdapter() {
+            public void mouseClicked(java.awt.event.MouseEvent evt) {
+                txtNombre2MouseClicked(evt);
+            }
             public void mousePressed(java.awt.event.MouseEvent evt) {
                 txtNombre2MousePressed(evt);
             }
@@ -263,7 +266,7 @@ public class AdminGrade extends javax.swing.JPanel {
 
         jPanel1.add(txtName, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 0, 560, 750));
 
-        jPanel3.setBackground(new java.awt.Color(254, 229, 229));
+        jPanel3.setBackground(new java.awt.Color(255, 242, 204));
 
         lblDelete.setBackground(new java.awt.Color(255, 210, 210));
 
@@ -277,7 +280,7 @@ public class AdminGrade extends javax.swing.JPanel {
             }
         });
 
-        jTable2.setBackground(new java.awt.Color(254, 229, 229));
+        jTable2.setBackground(new java.awt.Color(255, 242, 204));
         jTable2.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
                 {null, null, null},
@@ -473,12 +476,16 @@ public class AdminGrade extends javax.swing.JPanel {
     }//GEN-LAST:event_txtNameMouseEntered
 
     private void txtNombre2MousePressed(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtNombre2MousePressed
-        // TODO add your handling code here:
+        reStart(txtNombre2);
     }//GEN-LAST:event_txtNombre2MousePressed
 
     private void txtNombre2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNombre2ActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_txtNombre2ActionPerformed
+
+    private void txtNombre2MouseClicked(java.awt.event.MouseEvent evt) {//GEN-FIRST:event_txtNombre2MouseClicked
+        reStart(txtNombre2);
+    }//GEN-LAST:event_txtNombre2MouseClicked
 
     public void manyThingsJaja(){
         setImage(lblUser, "/images/grade.png"); 
